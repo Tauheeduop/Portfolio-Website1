@@ -1,0 +1,93 @@
+[debug] [2026-08-07T07:07:54.431Z] ----------------------------------------------------------------------
+[debug] [2026-08-07T07:07:54.440Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\faaaaaaas\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-08-07T07:07:54.442Z] CLI Version:   15.26.0
+[debug] [2026-08-07T07:07:54.442Z] Platform:      win32
+[debug] [2026-08-07T07:07:54.443Z] Node Version:  v24.11.1
+[debug] [2026-08-07T07:07:54.443Z] Detected Agent: unknown
+[debug] [2026-08-07T07:07:54.444Z] Time:          Fri Aug 07 2026 12:07:54 GMT+0500 (Pakistan Standard Time)
+[debug] [2026-08-07T07:07:54.444Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\Portfolio-Website\portfolio
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2026-08-07T07:08:32.269Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-08-07T07:08:32.269Z] > authorizing via signed-in user (tauheeduop@gmail.com)
+[debug] [2026-08-07T07:09:40.457Z] Checked if tokens are valid: true, expires at: 1786089571395
+[debug] [2026-08-07T07:09:40.458Z] Checked if tokens are valid: true, expires at: 1786089571395
+[debug] [2026-08-07T07:09:40.462Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2026-08-07T07:09:40.462Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"portfolio-website"}
+[debug] [2026-08-07T07:09:41.784Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2026-08-07T07:09:41.785Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_UNAVAILABLE","suggestedProjectId":"portfolio-website-f0ace"}
+[debug] [2026-08-07T07:12:24.116Z] ----------------------------------------------------------------------
+[debug] [2026-08-07T07:12:24.124Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\faaaaaaas\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-08-07T07:12:24.125Z] CLI Version:   15.26.0
+[debug] [2026-08-07T07:12:24.125Z] Platform:      win32
+[debug] [2026-08-07T07:12:24.126Z] Node Version:  v24.11.1
+[debug] [2026-08-07T07:12:24.126Z] Detected Agent: unknown
+[debug] [2026-08-07T07:12:24.127Z] Time:          Fri Aug 07 2026 12:12:24 GMT+0500 (Pakistan Standard Time)
+[debug] [2026-08-07T07:12:24.127Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\Portfolio-Website\portfolio
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-08-07T07:12:51.783Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-08-07T07:12:51.783Z] > authorizing via signed-in user (tauheeduop@gmail.com)
+[debug] [2026-08-07T07:12:51.819Z] Checked if tokens are valid: true, expires at: 1786089571395
+[debug] [2026-08-07T07:12:51.820Z] Checked if tokens are valid: true, expires at: 1786089571395
+[debug] [2026-08-07T07:12:51.824Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-08-07T07:12:53.647Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-08-07T07:12:53.648Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Hosting Setup
+[debug] [2026-08-07T07:13:17.270Z] Checked if tokens are valid: true, expires at: 1786089571395
+[debug] [2026-08-07T07:13:17.270Z] Checked if tokens are valid: true, expires at: 1786089571395
+[debug] [2026-08-07T07:13:17.271Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/portfolio-website-925ca [none]
+[debug] [2026-08-07T07:13:19.573Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/portfolio-website-925ca 200
+[debug] [2026-08-07T07:13:19.574Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/portfolio-website-925ca {"projectId":"portfolio-website-925ca","projectNumber":"856571830640","displayName":"portfolio-website","name":"projects/portfolio-website-925ca","resources":{"hostingSite":"portfolio-website-925ca"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_d59388df-a83a-42e7-b5dc-39ea85f9ebf6"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[debug] [2026-08-07T07:14:16.814Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\faaaaaaas\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:508:28)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1317:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:284:20)
+    at ReadStream.emit (node:events:520:35)
+    at emitKeys (node:internal/readline/utils:371:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+    at ReadStream.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+[error] 
+[error] Error: An unexpected error has occurred.

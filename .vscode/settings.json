@@ -1,0 +1,13 @@
+{
+  // Serve the static site over HTTP so ES modules (type="module") work.
+  // Opening index.html directly via file:// causes CORS errors.
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.root": "portfolio",
+  "liveServer.settings.ignoreFiles": [
+    ".vscode/**",
+    ".specify/**",
+    "specs/**"
+  ],
+  "liveServer.settings.donotShowInfoMsg": true,
+  "liveServer.settings.fullReload": true
+}

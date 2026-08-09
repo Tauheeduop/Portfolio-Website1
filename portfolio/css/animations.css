@@ -1,0 +1,146 @@
+/* ==========================================================================
+   animations.css — Subtle animation, transition & keyframe styles
+   ==========================================================================
+   Project    : Muhammad Atif Khan — AI Engineer Portfolio
+   Purpose    : Keyframes (blobs, particles, floats, glows, gradient flow),
+                AOS tuning/overrides, hover helpers and the reduced-motion
+                guard. All animation uses transform/opacity for performance.
+   Author     : Muhammad Atif Khan
+   File       : css/animations.css
+   Redesign   : 2026-08-03
+   NOTE       : AOS.init() config lives in js/animations.js; this file provides
+                CSS-side durations/offsets and the reduced-motion guard.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. AOS (Animate On Scroll) overrides & duration helpers
+   --------------------------------------------------------------------------
+   Conservative durations/offsets; keep transitions quick (<600ms).
+   -------------------------------------------------------------------------- */
+
+[data-aos] {
+    pointer-events: auto;             /* content stays interactive pre-anim */
+}
+
+/* Slightly soften AOS easing to feel premium (overrides js default) */
+[data-aos^="fade"][data-aos^="fade"] {
+    transition-duration: 600ms;
+}
+
+/* --------------------------------------------------------------------------
+   2. Keyframes
+   --------------------------------------------------------------------------
+   All loops are GPU-friendly (transform + opacity only).
+   -------------------------------------------------------------------------- */
+
+/* Slow full rotation — used for rings & conic borders */
+@keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* Gentle vertical bob — floating profile image & badges */
+@keyframes hero-float {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-12px); }
+}
+
+/* Slow drifting blobs in the hero background */
+@keyframes blob-drift {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33%      { transform: translate(28px, -22px) scale(1.06); }
+    66%      { transform: translate(-22px, 18px) scale(0.96); }
+}
+
+/* Rising, fading particles */
+@keyframes particle-rise {
+    0%   { transform: translateY(0) scale(0.6); opacity: 0; }
+    12%  { opacity: 0.8; }
+    80%  { opacity: 0.4; }
+    100% { transform: translateY(-105vh) scale(1); opacity: 0; }
+}
+
+/* Breathing glow behind the profile photo */
+@keyframes glow-pulse {
+    0%, 100% { opacity: 0.2;  transform: scale(0.96); }
+    50%      { opacity: 0.32; transform: scale(1.04); }
+}
+
+/* Pulsing ring around timeline icon nodes */
+@keyframes node-pulse {
+    0%, 100% { box-shadow: 0 12px 26px rgba(37, 99, 235, 0.32), 0 0 0 0 rgba(37, 99, 235, 0.35); }
+    50%      { box-shadow: 0 12px 26px rgba(37, 99, 235, 0.32), 0 0 0 12px rgba(37, 99, 235, 0); }
+}
+
+/* Animated gradient text (hero name) */
+@keyframes gradient-flow {
+    0%, 100% { background-position: 0% 50%; }
+    50%      { background-position: 100% 50%; }
+}
+
+/* Scroll-hint wheel dot */
+@keyframes scroll-dot {
+    0%   { transform: translateY(0);    opacity: 0; }
+    30%  { opacity: 1; }
+    100% { transform: translateY(14px); opacity: 0; }
+}
+
+/* --------------------------------------------------------------------------
+   3. Typing Effect
+   --------------------------------------------------------------------------
+   Hero typed-role caret blink (used by js/typing.js / Typed.js).
+   -------------------------------------------------------------------------- */
+
+.typed-cursor {
+    color: var(--color-primary);
+    font-weight: var(--font-weight-semibold);
+}
+
+/* --------------------------------------------------------------------------
+   4. Hover helpers (defined in components.css per component)
+   -------------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------
+   5. Reduced Motion Guard (accessibility, SC-005)
+   --------------------------------------------------------------------------
+   Disable transitions & animations for users with prefers-reduced-motion.
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    /* Ensure AOS-styled content is fully visible, never hidden mid-animation */
+    [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .typed-cursor {
+        display: none !important;
+    }
+
+    /* Stop decorative hero motion without removing the visuals */
+    .hero-blob,
+    .hero-image,
+    .hero-float-badge,
+    .hero-image-glow,
+    .particle {
+        animation: none !important;
+    }
+
+    .hero::before,
+    .hero::after {
+        display: none !important;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   End of animations.css
+   -------------------------------------------------------------------------- */

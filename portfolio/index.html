@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================================
+         AI Engineer Portfolio — Muhammad Atif Khan
+         File: index.html
+         Purpose: Production-ready HTML5 foundation (head + body skeleton)
+         Author : Muhammad Atif Khan
+         ============================================================ -->
+
+    <!-- Primary meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Atif Khan — AI Engineer, Machine Learning Engineer, Python Developer and Generative AI Engineer. Builds LangChain/LangGraph agents and LLM applications with Python, and teaches Computer Science at Government College Peshawar.">
+    <meta name="keywords" content="Muhammad Atif Khan, AI Engineer, Machine Learning Engineer, Python Developer, Generative AI, LangChain, LangGraph, FastAPI, LLM, Computer Science Lecturer, Pakistan">
+    <meta name="author" content="Muhammad Atif Khan">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="robots" content="index, follow">
+    <meta name="generator" content="HTML5, CSS3, JavaScript, Bootstrap 5">
+
+    <!-- ============================================================
+         Deploy-time URL: update SITE_URL here (canonical + og:url + og:image).
+         Used by search engines and social-card crawlers, which need an
+         absolute URL (relative og:image would fail to render on shares).
+         ============================================================ -->
+    <link rel="canonical" href="https://muhammadatifkhan.github.io/portfolio/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Muhammad Atif Khan — AI Engineer, ML Engineer & Python Developer">
+    <meta property="og:description" content="Portfolio of Muhammad Atif Khan — AI Engineer, Machine Learning Engineer, Python Developer and Generative AI Engineer. LangChain/LangGraph agents, LLM applications, and analytics dashboards.">
+    <meta property="og:url" content="https://muhammadatifkhan.github.io/portfolio/">
+    <meta property="og:site_name" content="Muhammad Atif Khan Portfolio">
+    <meta property="og:image" content="https://muhammadatifkhan.github.io/portfolio/assets/images/og-cover.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Muhammad Atif Khan — AI Engineer, ML Engineer & Python Developer">
+    <meta name="twitter:description" content="AI Engineer, ML Engineer, Python Developer & Generative AI Engineer. LangChain/LangGraph agents, LLM applications, and analytics dashboards.">
+    <meta name="twitter:image" content="https://muhammadatifkhan.github.io/portfolio/assets/images/og-cover.png">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+
+    <!-- ============================================================
+         CSS loading order:
+         1. Bootstrap          2. Bootstrap Icons        3. AOS
+         4. style.css          5. components.css
+         6. responsive.css     7. animations.css
+         ============================================================ -->
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="vendor/aos/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- No inline styles / scripts (Constitution) -->
+</head>
+<body>
+    <!-- Skip link: lets keyboard/screen-reader users jump past the nav -->
+    <a class="skip-link" href="#content">Skip to main content</a>
+
+    <!-- ============================================================
+         BODY — sections, header/nav/footer built in subsequent tasks.
+         ============================================================ -->
+
+    <!-- Header & Primary Navigation (Bootstrap 5) -->
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+            <div class="container">
+                <!-- Brand / logo placeholder (Home) -->
+                <a class="navbar-brand" href="#home">Muhammad<span class="navbar-brand-accent">Atif Khan</span></a>
+
+                <!-- Mobile hamburger toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Collapsible links (home → contact) -->
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#learning">Current Learning</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="content">
+        <!-- ============================================================
+             HERO — Muhammad Atif Khan
+             Bootstrap responsive grid. Placeholders only; typing animation
+             is NOT implemented here (handled later by js/typing.js).
+             ============================================================ -->
+        <section id="home" class="section hero" aria-labelledby="hero-heading">
+            <!-- Decorative background: gradient blobs + floating particles (visual only) -->
+            <div class="hero-bg" aria-hidden="true">
+                <span class="hero-blob hero-blob--one"></span>
+                <span class="hero-blob hero-blob--two"></span>
+                <span class="hero-blob hero-blob--three"></span>
+                <div class="hero-particles">
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                </div>
+            </div>
+            <div class="container">
+                <div class="row align-items-center gy-4">
+                    <!-- Text / headline (staggered fade-up via AOS) -->
+                    <div class="col-12 col-lg-7">
+                        <p class="hero-eyebrow" data-aos="fade-up" data-aos-delay="0">Hello, I'm</p>
+                        <h1 id="hero-heading" data-aos="fade-up" data-aos-delay="50">Muhammad Atif Khan</h1>
+                        <p class="hero-role" id="typed-role" data-aos="fade-up" data-aos-delay="100">AI Engineer &bull; Machine Learning Engineer &bull; Python Developer</p>
+                        <p class="hero-intro" data-aos="fade-up" data-aos-delay="200">
+                            I build practical AI and generative applications — LangChain/LangGraph
+                            agents, LLM-powered tools, and data analytics dashboards — and teach
+                            Computer Science. I turn ML ideas into clean, production-grade Python.
+                        </p>
+                        <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+                            <a href="assets/resume/Muhammad-Atif-Khan-Resume.pdf" class="btn btn-primary"
+                               download="Muhammad-Atif-Khan-Resume.pdf"
+                               aria-label="Download Muhammad Atif Khan resume (PDF)"
+                               data-resume-download>Download Resume</a>
+                            <a href="#projects" class="btn btn-outline-primary">View Projects</a>
+                        </div>
+                        <!-- Social icons (approved resume URLs) -->
+                        <div class="hero-social" data-aos="fade-up" data-aos-delay="400">
+                            <a href="mailto:muhammadatifkhan@gmail.com" class="hero-social-link" aria-label="Email Muhammad Atif Khan" title="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+                            <a href="https://github.com/muhammadatifkhan" class="hero-social-link" aria-label="GitHub profile" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i></a>
+                            <a href="https://linkedin.com/in/tauheed-ahmad-shah-76b957360" class="hero-social-link" aria-label="LinkedIn profile" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Profile image placeholder (fade-up, later in the stagger) -->
+                    <div class="col-12 col-lg-5" data-aos="fade-up" data-aos-delay="200">
+                        <div class="hero-image-wrap">
+                            <div class="hero-image-glow" aria-hidden="true"></div>
+                            <img src="assets/images/profile-placeholder.svg" alt="Professional headshot of Muhammad Atif Khan"
+                                 class="hero-image" width="360" height="360" loading="eager">
+                            <span class="hero-float-badge hero-float-badge--top" aria-hidden="true">
+                                <i class="bi bi-stars"></i> AI Engineer
+                            </span>
+                            <span class="hero-float-badge hero-float-badge--bottom" aria-hidden="true">
+                                <i class="bi bi-lightning-charge"></i> Generative AI
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             ABOUT — professional journey (from ATS resume)
+             ============================================================ -->
+        <section id="about" class="section" aria-labelledby="about-heading">
+            <div class="container">
+                <p class="section-eyebrow">About</p>
+                <h2 id="about-heading" class="section-title">About Me</h2>
+                <!-- Derived stats (values reflect content already on this page) -->
+                <div class="row g-3 g-md-4 stats-row" data-aos="fade-up">
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card">
+                            <span class="stat-value">2+</span>
+                            <span class="stat-label">Years Teaching</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card">
+                            <span class="stat-value">6</span>
+                            <span class="stat-label">Featured Projects</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card">
+                            <span class="stat-value">30+</span>
+                            <span class="stat-label">Skills &amp; Technologies</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-card">
+                            <span class="stat-value">4</span>
+                            <span class="stat-label">Core Engineering Roles</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-glass" data-aos="fade-up" data-aos-delay="100">
+                <div class="row gy-4">
+                    <!-- Profile & career story -->
+                    <div class="col-12 col-lg-7">
+                        <h3 class="about-subtitle">Professional Summary</h3>
+                        <p>
+                            Computer Science Lecturer and AI Engineer specializing in Machine Learning,
+                            Generative AI, and Python development. I design and build practical
+                            LLM-powered applications — LangChain/LangGraph agents, intelligent
+                            chatbots, and analytics dashboards — while teaching computer science and
+                            preparing students for careers in technology.
+                        </p>
+
+                        <h3 class="about-subtitle">AI / ML Engineer Profile</h3>
+                        <p>
+                            I engineer end-to-end AI solutions, from data and prompt design to deployable
+                            agents. My work covers LLM-based agents, Generative AI applications, and
+                            predictive analytics, with hands-on use of LangChain, LangGraph, and FastAPI.
+                        </p>
+
+                        <h3 class="about-subtitle">Python Developer Profile</h3>
+                        <p>
+                            I write clean, production-grade Python across my projects and teaching —
+                            building APIs, automation, and data pipelines, and applying best practices
+                            that keep code readable, testable, and maintainable.
+                        </p>
+
+                        <h3 class="about-subtitle">Teaching Experience</h3>
+                        <p>
+                            As Lecturer of Computer Science at Government College Peshawar (May 2024 –
+                            present), I teach core and applied computer science, bridging theory with
+                            the practical AI and programming skills students need in the industry.
+                        </p>
+
+                        <h3 class="about-subtitle">Career Objectives</h3>
+                        <p>
+                            I aim to grow as an AI Engineer and Machine Learning Engineer, building
+                            impactful Generative AI and LLM applications in an international, product-driven
+                            environment — while continuing to share knowledge through teaching and
+                            mentorship.
+                        </p>
+                    </div>
+
+                    <!-- Identity chips -->
+                    <div class="col-12 col-lg-5">
+                        <div class="about-chips">
+                            <span class="chip">Computer Science Lecturer</span>
+                            <span class="chip">AI Engineer</span>
+                            <span class="chip">Python Developer</span>
+                            <span class="chip">Machine Learning Engineer</span>
+                            <span class="chip">Generative AI Developer</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SKILLS — category card grid (layout only)
+             ============================================================ -->
+        <section id="skills" class="section" aria-labelledby="skills-heading">
+            <div class="container">
+                <p class="section-eyebrow">Expertise</p>
+                <h2 id="skills-heading" class="section-title">Skills</h2>
+                <div class="row g-4">
+                    <!-- Programming Languages -->
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="card skill-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-code-slash skill-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Programming Languages</h3>
+                                <ul class="skill-list">
+                                    <li class="chip">Python</li>
+                                    <li class="chip">JavaScript</li>
+                                    <li class="chip">PHP</li>
+                                    <li class="chip">HTML5</li>
+                                    <li class="chip">CSS3</li>
+                                    <li class="chip">SQL</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI / ML -->
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="card skill-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-cpu skill-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">AI / ML</h3>
+                                <ul class="skill-list">
+                                    <li class="chip">Machine Learning</li>
+                                    <li class="chip">Deep Learning</li>
+                                    <li class="chip">Natural Language Processing (NLP)</li>
+                                    <li class="chip">Large Language Models (LLMs)</li>
+                                    <li class="chip">Generative AI</li>
+                                    <li class="chip">Model Training</li>
+                                    <li class="chip">Feature Engineering</li>
+                                    <li class="chip">Data Preprocessing</li>
+                                    <li class="chip">Agentic AI</li>
+                                    <li class="chip">Prompt Engineering</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks -->
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card skill-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-diagram-3 skill-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Frameworks</h3>
+                                <ul class="skill-list">
+                                    <li class="chip">LangChain</li>
+                                    <li class="chip">LangGraph</li>
+                                    <li class="chip">FastAPI</li>
+                                    <li class="chip">Flask</li>
+                                    <li class="chip">Django</li>
+                                    <li class="chip">Streamlit</li>
+                                    <li class="chip">Bootstrap</li>
+                                    <li class="chip">Laravel (MVC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+                        <div class="card skill-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-database skill-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Databases</h3>
+                                <ul class="skill-list">
+                                    <li class="chip">MySQL</li>
+                                    <li class="chip">SQLite</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI Tools -->
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card skill-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-robot skill-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">AI Tools</h3>
+                                <ul class="skill-list">
+                                    <li class="chip">Google Gemini API</li>
+                                    <li class="chip">Twilio (WhatsApp)</li>
+                                    <li class="chip">n8n</li>
+                                    <li class="chip">OpenAI-compatible APIs</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Platforms -->
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+                        <div class="card skill-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-cloud skill-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Platforms</h3>
+                                <ul class="skill-list">
+                                    <li class="chip">GitHub</li>
+                                    <li class="chip">Render</li>
+                                    <li class="chip">Visual Studio Code (VS Code)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             FEATURED PROJECTS — responsive card grid (layout only)
+             ============================================================ -->
+        <section id="projects" class="section" aria-labelledby="projects-heading">
+            <div class="container">
+                <p class="section-eyebrow">Work</p>
+                <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+                <div class="row g-4">
+
+                    <!-- Project 1 -->
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <article class="card project-card h-100">
+                            <div class="project-media" aria-hidden="true"><i class="bi bi-whatsapp project-media-icon"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">WhatsApp LangChain AI Agent</h3>
+                                <p class="card-text project-desc">Short description placeholder (approved resume content).</p>
+                                <ul class="project-stack">
+                                    <li class="chip">LangChain</li>
+                                    <li class="chip">Python</li>
+                                </ul>
+                                <a href="https://github.com/muhammadatifkhan" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="View WhatsApp LangChain AI Agent on GitHub"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                        <article class="card project-card h-100">
+                            <div class="project-media" aria-hidden="true"><i class="bi bi-stars project-media-icon"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Gemini Powered Chatbot</h3>
+                                <p class="card-text project-desc">Short description placeholder (approved resume content).</p>
+                                <ul class="project-stack">
+                                    <li class="chip">Google Gemini API</li>
+                                    <li class="chip">Python</li>
+                                </ul>
+                                <a href="https://github.com/muhammadatifkhan" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="View Gemini Powered Chatbot on GitHub"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <article class="card project-card h-100">
+                            <div class="project-media" aria-hidden="true"><i class="bi bi-file-earmark-text project-media-icon"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Resume Analyzer</h3>
+                                <p class="card-text project-desc">Short description placeholder (approved resume content).</p>
+                                <ul class="project-stack">
+                                    <li class="chip">NLP</li>
+                                    <li class="chip">Python</li>
+                                </ul>
+                                <a href="https://github.com/muhammadatifkhan" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="View Resume Analyzer on GitHub"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+                        <article class="card project-card h-100">
+                            <div class="project-media" aria-hidden="true"><i class="bi bi-youtube project-media-icon"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">YouTube Analytics AI Agent</h3>
+                                <p class="card-text project-desc">Short description placeholder (approved resume content).</p>
+                                <ul class="project-stack">
+                                    <li class="chip">LangChain</li>
+                                    <li class="chip">Python</li>
+                                </ul>
+                                <a href="https://github.com/muhammadatifkhan" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="View YouTube Analytics AI Agent on GitHub"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <article class="card project-card h-100">
+                            <div class="project-media" aria-hidden="true"><i class="bi bi-tiktok project-media-icon"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">TikTok Viral Analytics Agent</h3>
+                                <p class="card-text project-desc">Short description placeholder (approved resume content).</p>
+                                <ul class="project-stack">
+                                    <li class="chip">LangChain</li>
+                                    <li class="chip">Python</li>
+                                </ul>
+                                <a href="https://github.com/muhammadatifkhan" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="View TikTok Viral Analytics Agent on GitHub"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+                        <article class="card project-card h-100">
+                            <div class="project-media" aria-hidden="true"><i class="bi bi-bar-chart-line project-media-icon"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Loan Analytics Dashboard</h3>
+                                <p class="card-text project-desc">Short description placeholder (approved resume content).</p>
+                                <ul class="project-stack">
+                                    <li class="chip">Analytics</li>
+                                    <li class="chip">Python</li>
+                                </ul>
+                                <a href="https://github.com/muhammadatifkhan" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="View Loan Analytics Dashboard on GitHub"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             EXPERIENCE — timeline layout (placeholders only)
+             ============================================================ -->
+        <section id="experience" class="section" aria-labelledby="experience-heading">
+            <div class="container">
+                <p class="section-eyebrow">Career</p>
+                <h2 id="experience-heading" class="section-title">Professional Experience</h2>
+                <div class="timeline">
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true"></div>
+                            <span class="timeline-icon" aria-hidden="true"><i class="bi bi-briefcase"></i></span>
+                            <article class="card timeline-card">
+                                <div class="card-body">
+                                    <h3 class="timeline-role">Lecturer, Computer Science</h3>
+                                    <p class="timeline-org">Government College Peshawar</p>
+                                    <p class="timeline-period">May 2024 – Present</p>
+                                    <ul class="timeline-responsibilities">
+                                        <li>Deliver undergraduate-level instruction in Python programming, data structures, algorithms, and software engineering principles.</li>
+                                        <li>Develop and modernize course curricula integrating practical AI/ML concepts, tools, and hands-on project-based assignments.</li>
+                                        <li>Mentor students on capstone projects involving machine learning models, web APIs, and data analysis workflows.</li>
+                                        <li>Leverage instructional background to communicate complex technical concepts clearly — a skill directly transferable to collaborative engineering teams.</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             EDUCATION — timeline cards (approved degrees)
+             ============================================================ -->
+        <section id="education" class="section" aria-labelledby="education-heading">
+            <div class="container">
+                <p class="section-eyebrow">Background</p>
+                <h2 id="education-heading" class="section-title">Education</h2>
+                <div class="timeline">
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true"></div>
+                            <span class="timeline-icon" aria-hidden="true"><i class="bi bi-mortarboard"></i></span>
+                            <article class="card timeline-card">
+                                <div class="card-body">
+                                    <h3 class="timeline-role">Bs Computer Science</h3>
+                                    <p class="timeline-org">Abasyn University, Peshawar</p>
+                                    <p class="timeline-period">2025</p>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true"></div>
+                            <span class="timeline-icon" aria-hidden="true"><i class="bi bi-journal-code"></i></span>
+                            <article class="card timeline-card">
+                                <div class="card-body">
+                                    <h3 class="timeline-role">F.Sc. Computer Science</h3>
+                                    <p class="timeline-org">Islami College Peshawar</p>
+                                    <p class="timeline-period">2021</p>
+                                </div>
+                            </article>
+                        </li>
+                        <!--<li class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true"></div>
+                            <span class="timeline-icon" aria-hidden="true"><i class="bi bi-journal-bookmark"></i></span>
+                            <article class="card timeline-card">
+                                <div class="card-body">
+                                    <h3 class="timeline-role">F.Sc. Computer Science</h3>
+                                    <p class="timeline-org">Institution placeholder</p>
+                                    <p class="timeline-period">Year placeholder</p>
+                                </div>
+                            </article>
+                        </li>-->
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             CURRENT LEARNING — technologies currently being explored
+             ============================================================ -->
+        <section id="learning" class="section" aria-labelledby="learning-heading">
+            <div class="container">
+                <p class="section-eyebrow">Growth</p>
+                <h2 id="learning-heading" class="section-title">Current Learning</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="card learning-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-lightning-charge learning-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Pydantic AI</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="card learning-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-people learning-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">CrewAI</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card learning-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-graph-up learning-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">LangSmith</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+                        <div class="card learning-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-diagram-2 learning-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Model Context Protocol (MCP)</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card learning-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-terminal learning-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Claude Code</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+                        <div class="card learning-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-window-sidebar learning-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">OpenAI APIs</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             CONTACT — placeholder rows (layout only; functionality later)
+             ============================================================ -->
+        <section id="contact" class="section" aria-labelledby="contact-heading">
+            <div class="container">
+                <p class="section-eyebrow">Connect</p>
+                <h2 id="contact-heading" class="section-title">Contact</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="card contact-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-telephone contact-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Phone</h3>
+                                <p class="contact-value"><a href="tel:+923109835824">+92-310-9835824</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="card contact-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-envelope contact-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Email</h3>
+                                <p class="contact-value"><a href="mailto:muhammadatifkhan@gmail.com">muhammadatifkhan@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card contact-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-geo-alt contact-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">Location</h3>
+                                <p class="contact-value">Peshawar, Pakistan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+                        <div class="card contact-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-linkedin contact-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">LinkedIn</h3>
+                                <p class="contact-value"><a href="https://linkedin.com/in/tauheed-ahmad-shah-76b957360" target="_blank" rel="noopener noreferrer">linkedin.com/in/tauheed-ahmad-shah</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card contact-card h-100">
+                            <div class="card-body">
+                                <i class="bi bi-github contact-icon" aria-hidden="true"></i>
+                                <h3 class="card-title h5">GitHub</h3>
+                                <p class="contact-value"><a href="https://github.com/muhammadatifkhan" target="_blank" rel="noopener noreferrer">github.com/muhammadatifkhan</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+         FOOTER — copyright, quick nav, socials, back-to-top
+         ============================================================ -->
+    <footer class="footer" aria-labelledby="footer-heading">
+        <div class="container">
+            <div class="footer-inner">
+                <p id="footer-heading" class="footer-copyright">&copy; <span class="footer-year">2026</span> Muhammad Atif Khan. All rights reserved.</p>
+
+                <!-- Quick navigation -->
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <ul class="footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <!--<li><a href="#experience">Experience</a></li>-->
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#learning">Current Learning</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Social icons -->
+                <ul class="footer-social">
+                    <li><a href="mailto:muhammadatifkhan@gmail.com" class="footer-social-link" aria-label="Email" title="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a></li>
+                    <li><a href="https://github.com/muhammadatifkhan" class="footer-social-link" aria-label="GitHub profile" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i></a></li>
+                    <li><a href="https://linkedin.com/in/tauheed-ahmad-shah-76b957360" class="footer-social-link" aria-label="LinkedIn profile" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+                </ul>
+
+                <!-- Back-to-top placeholder (wired in T043/scroll.js) -->
+                <a href="#home" class="back-to-top" aria-label="Back to top" title="Back to top">
+                    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================
+         JavaScript loading (end of body)
+         Order: vendor globals (defer) → our ES6 modules (type="module").
+         1-Bootstrap   2-AOS    3-Typed.js   4-main   5-navigation
+         6-scroll      7-typing 8-animations  9-contact 10-utilities
+         ============================================================ -->
+    <script defer src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script defer src="vendor/aos/aos.js"></script>
+    <script defer src="vendor/typed/typed.umd.js"></script>
+    <!-- main.js is the sole ES-module entry; it imports the feature modules. -->
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>

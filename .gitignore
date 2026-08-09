@@ -1,0 +1,8 @@
+# Node.js / build artifacts (if any future tooling is added)
+node_modules/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

@@ -1,0 +1,144 @@
+/* ==========================================================================
+   responsive.css — Mobile-first responsive overrides
+   ==========================================================================
+   Project    : Muhammad Atif Khan — AI Engineer Portfolio
+   Purpose    : Media-query breakpoint overrides for desktop, laptop, tablet
+                and mobile, using Bootstrap 5 breakpoint values. Mobile-first:
+                base styles in style.css/components.css, enhancements added
+                with min-width queries below.
+   Author     : Muhammad Atif Khan
+   File       : css/responsive.css
+   Redesign   : 2026-08-03
+   NOTE       : Breakpoints — <576px (base mobile), 576px (sm), 768px (md),
+                992px (lg), 1200px (xl), 1400px (xxl).
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Base (mobile, <576px) — compact spacing, tighter containers
+   -------------------------------------------------------------------------- */
+
+.section {
+    padding-top: var(--space-7);
+    padding-bottom: var(--space-7);
+}
+
+/* Timeline keeps its rail but stays readable on small screens */
+.timeline-item {
+    padding-left: 5rem;
+}
+
+.about-glass {
+    padding: var(--space-5);
+}
+
+/* Hero floats / scroll hint tidy-up on tiny screens */
+.hero::before,
+.hero::after {
+    display: none;
+}
+
+/* --------------------------------------------------------------------------
+   1. Small — ≥576px (large phones)
+   --------------------------------------------------------------------------
+   Scale up hero text; slightly roomier stats.
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 576px) {
+    .hero h1 {
+        font-size: clamp(2.75rem, 7vw, 4rem);
+    }
+
+    .about-glass {
+        padding: var(--space-6);
+    }
+}
+
+/* --------------------------------------------------------------------------
+   2. Medium — ≥768px (tablets)
+   --------------------------------------------------------------------------
+   Larger hero image, scroll hint appears, 2-column grids.
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 768px) {
+    .hero .hero-image {
+        width: min(86%, 360px);
+    }
+
+    .hero::before,
+    .hero::after {
+        display: block;
+    }
+
+    .timeline-item {
+        padding-left: 6.5rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   3. Large — ≥992px (laptops)
+   --------------------------------------------------------------------------
+   Nav becomes a centered floating pill; hero centers vertically; 3-col grids;
+   generous section spacing.
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 992px) {
+    header.sticky-top {
+        padding: 1.1rem 0 0;
+    }
+
+    .navbar {
+        margin: 0 auto;
+        max-width: 1000px;
+    }
+
+    .hero {
+        min-height: calc(100vh - 90px);
+        display: flex;
+        align-items: center;
+    }
+
+    .hero .container {
+        width: 100%;
+    }
+
+    .section {
+        padding-top: var(--space-8);
+        padding-bottom: var(--space-8);
+    }
+}
+
+/* --------------------------------------------------------------------------
+   4. Extra large — ≥1200px (desktops)
+   --------------------------------------------------------------------------
+   Comfortable max-width container, wider timeline, larger headline.
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 1200px) {
+    .hero h1 {
+        font-size: clamp(3rem, 4.6vw, 4.4rem);
+    }
+
+    .navbar {
+        max-width: 1060px;
+    }
+
+    .timeline {
+        max-width: 860px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   5. Very large — ≥1400px (xxl displays)
+   --------------------------------------------------------------------------
+   Optional container tightening to keep line length readable.
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1280px;   /* comfortable — keeps text readable */
+    }
+}
+
+/* --------------------------------------------------------------------------
+   End of responsive.css
+   -------------------------------------------------------------------------- */

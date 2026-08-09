@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-label="Professional headshot placeholder">
+  <rect width="360" height="360" fill="#e8eef7"/>
+  <circle cx="180" cy="150" r="52" fill="#94a3b8"/>
+  <path d="M180 220 C130 220 104 248 104 292 L104 306 L256 306 L256 292 C256 248 230 220 180 220 Z" fill="#94a3b8"/>
+  <text x="180" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1f3a5f" text-anchor="middle" dominant-baseline="middle">Profile</text>
+  <text x="180" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#5c6470" text-anchor="middle">Placeholder</text>
+</svg>
